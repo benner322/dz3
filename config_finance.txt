@@ -1,0 +1,11 @@
+var basecapital 1.0e5
+var growthyears 2.0e0
+var ratemult 1.1e0
+
+var futurecapital ${ basecapital ratemult pow }
+
+var profits [ 2.5e4 3.0e4 2.8e4 ]
+
+var maxprofit ${ 3.0e4 2.8e4 max }
+
+var adjustedcapital ${ futurecapital 5.0e3 + }

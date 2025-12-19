@@ -1,0 +1,11 @@
+var cpucores 8.0e0
+var basefreq 2.5e0
+var boostmult 2.0e0
+
+var boostfreq ${ basefreq boostmult pow }
+
+var rammodules [ 8.0e0 8.0e0 16.0e0 ]
+
+var maxram ${ 8.0e0 16.0e0 max }
+
+var totalcpu ${ cpucores 1.0e0 + }

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config><cpucores>8.0</cpucores><basefreq>2.5</basefreq><boostmult>2.0</boostmult><boostfreq>6.25</boostfreq><rammodules><item>8.0</item><item>8.0</item><item>16.0</item></rammodules><maxram>16.0</maxram><totalcpu>9.0</totalcpu></config>

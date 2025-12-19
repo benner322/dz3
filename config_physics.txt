@@ -1,0 +1,10 @@
+var baselength 2.0e1
+var scalefactor 2.0e0
+
+var scaledlength ${ baselength scalefactor pow }
+
+var measurements [ 1.5e1 2.0e1 2.5e1 ]
+
+var maxmeasurement ${ 2.0e1 2.5e1 max }
+
+var correctedlength ${ scaledlength 1.0e0 + }
